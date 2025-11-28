@@ -1,0 +1,401 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LENOVO\\source\\repos\\MicroService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C3781637-8722-4760-BEAF-152CC1FF5E0F}|OrdersAPI\\OrdersAPI.csproj|c:\\users\\lenovo\\source\\repos\\microservice\\ordersapi\\migrations\\20251125214950_addproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3781637-8722-4760-BEAF-152CC1FF5E0F}|OrdersAPI\\OrdersAPI.csproj|solutionrelative:ordersapi\\migrations\\20251125214950_addproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3781637-8722-4760-BEAF-152CC1FF5E0F}|OrdersAPI\\OrdersAPI.csproj|c:\\users\\lenovo\\source\\repos\\microservice\\ordersapi\\consumers\\productcreatedconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3781637-8722-4760-BEAF-152CC1FF5E0F}|OrdersAPI\\OrdersAPI.csproj|solutionrelative:ordersapi\\consumers\\productcreatedconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3781637-8722-4760-BEAF-152CC1FF5E0F}|OrdersAPI\\OrdersAPI.csproj|c:\\users\\lenovo\\source\\repos\\microservice\\ordersapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C3781637-8722-4760-BEAF-152CC1FF5E0F}|OrdersAPI\\OrdersAPI.csproj|solutionrelative:ordersapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3781637-8722-4760-BEAF-152CC1FF5E0F}|OrdersAPI\\OrdersAPI.csproj|c:\\users\\lenovo\\source\\repos\\microservice\\ordersapi\\data\\ordersapicontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3781637-8722-4760-BEAF-152CC1FF5E0F}|OrdersAPI\\OrdersAPI.csproj|solutionrelative:ordersapi\\data\\ordersapicontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3781637-8722-4760-BEAF-152CC1FF5E0F}|OrdersAPI\\OrdersAPI.csproj|c:\\users\\lenovo\\source\\repos\\microservice\\ordersapi\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3781637-8722-4760-BEAF-152CC1FF5E0F}|OrdersAPI\\OrdersAPI.csproj|solutionrelative:ordersapi\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29B99D34-FDC3-4046-B053-F7104B89D920}|ApiGateway\\ApiGateway.csproj|c:\\users\\lenovo\\source\\repos\\microservice\\apigateway\\ocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{29B99D34-FDC3-4046-B053-F7104B89D920}|ApiGateway\\ApiGateway.csproj|solutionrelative:apigateway\\ocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3781637-8722-4760-BEAF-152CC1FF5E0F}|OrdersAPI\\OrdersAPI.csproj|c:\\users\\lenovo\\source\\repos\\microservice\\ordersapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C3781637-8722-4760-BEAF-152CC1FF5E0F}|OrdersAPI\\OrdersAPI.csproj|solutionrelative:ordersapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29B99D34-FDC3-4046-B053-F7104B89D920}|ApiGateway\\ApiGateway.csproj|c:\\users\\lenovo\\source\\repos\\microservice\\apigateway\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{29B99D34-FDC3-4046-B053-F7104B89D920}|ApiGateway\\ApiGateway.csproj|solutionrelative:apigateway\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{106CCDA6-4FD8-4B88-91C8-6B120B740F13}|ProductsAPI\\ProductsAPI.csproj|c:\\users\\lenovo\\source\\repos\\microservice\\productsapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{106CCDA6-4FD8-4B88-91C8-6B120B740F13}|ProductsAPI\\ProductsAPI.csproj|solutionrelative:productsapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29B99D34-FDC3-4046-B053-F7104B89D920}|ApiGateway\\ApiGateway.csproj|c:\\users\\lenovo\\source\\repos\\microservice\\apigateway\\apigateway.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{29B99D34-FDC3-4046-B053-F7104B89D920}|ApiGateway\\ApiGateway.csproj|solutionrelative:apigateway\\apigateway.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29B99D34-FDC3-4046-B053-F7104B89D920}|ApiGateway\\ApiGateway.csproj|c:\\users\\lenovo\\source\\repos\\microservice\\apigateway\\apigateway.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{29B99D34-FDC3-4046-B053-F7104B89D920}|ApiGateway\\ApiGateway.csproj|solutionrelative:apigateway\\apigateway.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29B99D34-FDC3-4046-B053-F7104B89D920}|ApiGateway\\ApiGateway.csproj|c:\\users\\lenovo\\source\\repos\\microservice\\apigateway\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29B99D34-FDC3-4046-B053-F7104B89D920}|ApiGateway\\ApiGateway.csproj|solutionrelative:apigateway\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3781637-8722-4760-BEAF-152CC1FF5E0F}|OrdersAPI\\OrdersAPI.csproj|c:\\users\\lenovo\\source\\repos\\microservice\\ordersapi\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3781637-8722-4760-BEAF-152CC1FF5E0F}|OrdersAPI\\OrdersAPI.csproj|solutionrelative:ordersapi\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3781637-8722-4760-BEAF-152CC1FF5E0F}|OrdersAPI\\OrdersAPI.csproj|c:\\users\\lenovo\\source\\repos\\microservice\\ordersapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3781637-8722-4760-BEAF-152CC1FF5E0F}|OrdersAPI\\OrdersAPI.csproj|solutionrelative:ordersapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3781637-8722-4760-BEAF-152CC1FF5E0F}|OrdersAPI\\OrdersAPI.csproj|c:\\users\\lenovo\\source\\repos\\microservice\\ordersapi\\entities\\orders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3781637-8722-4760-BEAF-152CC1FF5E0F}|OrdersAPI\\OrdersAPI.csproj|solutionrelative:ordersapi\\entities\\orders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3781637-8722-4760-BEAF-152CC1FF5E0F}|OrdersAPI\\OrdersAPI.csproj|c:\\users\\lenovo\\source\\repos\\microservice\\ordersapi\\ordersapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{C3781637-8722-4760-BEAF-152CC1FF5E0F}|OrdersAPI\\OrdersAPI.csproj|solutionrelative:ordersapi\\ordersapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{106CCDA6-4FD8-4B88-91C8-6B120B740F13}|ProductsAPI\\ProductsAPI.csproj|c:\\users\\lenovo\\source\\repos\\microservice\\productsapi\\data\\productsapicontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{106CCDA6-4FD8-4B88-91C8-6B120B740F13}|ProductsAPI\\ProductsAPI.csproj|solutionrelative:productsapi\\data\\productsapicontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{106CCDA6-4FD8-4B88-91C8-6B120B740F13}|ProductsAPI\\ProductsAPI.csproj|c:\\users\\lenovo\\source\\repos\\microservice\\productsapi\\entities\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{106CCDA6-4FD8-4B88-91C8-6B120B740F13}|ProductsAPI\\ProductsAPI.csproj|solutionrelative:productsapi\\entities\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LENOVO\\source\\repos\\MicroService\\ProductsAPI\\Migrations\\20251119093831_Dbcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ProductsAPI\\Migrations\\20251119093831_Dbcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\menya\\source\\repos\\MicroService\\ProductsAPI\\Migrations\\20251119082004_DBCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3781637-8722-4760-BEAF-152CC1FF5E0F}|OrdersAPI\\OrdersAPI.csproj|c:\\users\\lenovo\\source\\repos\\microservice\\ordersapi\\migrations\\20251119102120_dbcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3781637-8722-4760-BEAF-152CC1FF5E0F}|OrdersAPI\\OrdersAPI.csproj|solutionrelative:ordersapi\\migrations\\20251119102120_dbcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{106CCDA6-4FD8-4B88-91C8-6B120B740F13}|ProductsAPI\\ProductsAPI.csproj|c:\\users\\lenovo\\source\\repos\\microservice\\productsapi\\migrations\\20251119095527_dbcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{106CCDA6-4FD8-4B88-91C8-6B120B740F13}|ProductsAPI\\ProductsAPI.csproj|solutionrelative:productsapi\\migrations\\20251119095527_dbcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 218,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1674689288:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20251125214950_addproduct.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\MicroService\\OrdersAPI\\Migrations\\20251125214950_addproduct.cs",
+              "RelativeDocumentMoniker": "OrdersAPI\\Migrations\\20251125214950_addproduct.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\MicroService\\OrdersAPI\\Migrations\\20251125214950_addproduct.cs",
+              "RelativeToolTip": "OrdersAPI\\Migrations\\20251125214950_addproduct.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T21:49:51.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\MicroService\\OrdersAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "OrdersAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\MicroService\\OrdersAPI\\appsettings.json",
+              "RelativeToolTip": "OrdersAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-25T21:44:05.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\MicroService\\OrdersAPI\\Product.cs",
+              "RelativeDocumentMoniker": "OrdersAPI\\Product.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\MicroService\\OrdersAPI\\Product.cs",
+              "RelativeToolTip": "OrdersAPI\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T21:42:42.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductCreatedConsumer.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\MicroService\\OrdersAPI\\Consumers\\ProductCreatedConsumer.cs",
+              "RelativeDocumentMoniker": "OrdersAPI\\Consumers\\ProductCreatedConsumer.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\MicroService\\OrdersAPI\\Consumers\\ProductCreatedConsumer.cs",
+              "RelativeToolTip": "OrdersAPI\\Consumers\\ProductCreatedConsumer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T21:36:07.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\MicroService\\ProductsAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ProductsAPI\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\MicroService\\ProductsAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ProductsAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-22T18:04:54.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\MicroService\\OrdersAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "OrdersAPI\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\MicroService\\OrdersAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "OrdersAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-22T18:11:41.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrdersAPIContext.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\MicroService\\OrdersAPI\\Data\\OrdersAPIContext.cs",
+              "RelativeDocumentMoniker": "OrdersAPI\\Data\\OrdersAPIContext.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\MicroService\\OrdersAPI\\Data\\OrdersAPIContext.cs",
+              "RelativeToolTip": "OrdersAPI\\Data\\OrdersAPIContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T10:09:09.733Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\MicroService\\ApiGateway\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ApiGateway\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\MicroService\\ApiGateway\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ApiGateway\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-22T18:03:07.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ApiGateway",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\MicroService\\ApiGateway\\ApiGateway.csproj",
+              "RelativeDocumentMoniker": "ApiGateway\\ApiGateway.csproj",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\MicroService\\ApiGateway\\ApiGateway.csproj",
+              "RelativeToolTip": "ApiGateway\\ApiGateway.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-22T18:01:06.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\MicroService\\ApiGateway\\Program.cs",
+              "RelativeDocumentMoniker": "ApiGateway\\Program.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\MicroService\\ApiGateway\\Program.cs",
+              "RelativeToolTip": "ApiGateway\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T10:37:25.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Ocelot.json",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\MicroService\\ApiGateway\\Ocelot.json",
+              "RelativeDocumentMoniker": "ApiGateway\\Ocelot.json",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\MicroService\\ApiGateway\\Ocelot.json",
+              "RelativeToolTip": "ApiGateway\\Ocelot.json",
+              "ViewState": "AgIAABgAAAAAAAAAAAAQwCwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-19T10:32:30.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ApiGateway.csproj",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\MicroService\\ApiGateway\\ApiGateway.csproj",
+              "RelativeDocumentMoniker": "ApiGateway\\ApiGateway.csproj",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\MicroService\\ApiGateway\\ApiGateway.csproj",
+              "RelativeToolTip": "ApiGateway\\ApiGateway.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-19T10:24:19.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20251119102120_DbCreate.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\MicroService\\OrdersAPI\\Migrations\\20251119102120_DbCreate.cs",
+              "RelativeDocumentMoniker": "OrdersAPI\\Migrations\\20251119102120_DbCreate.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\MicroService\\OrdersAPI\\Migrations\\20251119102120_DbCreate.cs",
+              "RelativeToolTip": "OrdersAPI\\Migrations\\20251119102120_DbCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T10:21:20.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\MicroService\\OrdersAPI\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "OrdersAPI\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\MicroService\\OrdersAPI\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "OrdersAPI\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T10:20:10.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "OrdersAPI.http",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\MicroService\\OrdersAPI\\OrdersAPI.http",
+              "RelativeDocumentMoniker": "OrdersAPI\\OrdersAPI.http",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\MicroService\\OrdersAPI\\OrdersAPI.http",
+              "RelativeToolTip": "OrdersAPI\\OrdersAPI.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-11-19T10:19:48.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\MicroService\\OrdersAPI\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "OrdersAPI\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\MicroService\\OrdersAPI\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "OrdersAPI\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAxwBUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T10:00:36.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ProductsAPIContext.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\MicroService\\ProductsAPI\\Data\\ProductsAPIContext.cs",
+              "RelativeDocumentMoniker": "ProductsAPI\\Data\\ProductsAPIContext.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\MicroService\\ProductsAPI\\Data\\ProductsAPIContext.cs",
+              "RelativeToolTip": "ProductsAPI\\Data\\ProductsAPIContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T09:25:43.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Orders.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\MicroService\\OrdersAPI\\entities\\Orders.cs",
+              "RelativeDocumentMoniker": "OrdersAPI\\entities\\Orders.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\MicroService\\OrdersAPI\\entities\\Orders.cs",
+              "RelativeToolTip": "OrdersAPI\\entities\\Orders.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T09:59:17.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "20251119095527_Dbcreate.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\MicroService\\ProductsAPI\\Migrations\\20251119095527_Dbcreate.cs",
+              "RelativeDocumentMoniker": "ProductsAPI\\Migrations\\20251119095527_Dbcreate.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\MicroService\\ProductsAPI\\Migrations\\20251119095527_Dbcreate.cs",
+              "RelativeToolTip": "ProductsAPI\\Migrations\\20251119095527_Dbcreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T09:55:27.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Products.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\MicroService\\ProductsAPI\\entities\\Products.cs",
+              "RelativeDocumentMoniker": "ProductsAPI\\entities\\Products.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\MicroService\\ProductsAPI\\entities\\Products.cs",
+              "RelativeToolTip": "ProductsAPI\\entities\\Products.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T08:14:27.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "20251119093831_Dbcreate.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\MicroService\\ProductsAPI\\Migrations\\20251119093831_Dbcreate.cs",
+              "RelativeDocumentMoniker": "ProductsAPI\\Migrations\\20251119093831_Dbcreate.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\MicroService\\ProductsAPI\\Migrations\\20251119093831_Dbcreate.cs",
+              "RelativeToolTip": "ProductsAPI\\Migrations\\20251119093831_Dbcreate.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T09:38:31.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20251119082004_DBCreate.cs",
+              "DocumentMoniker": "C:\\Users\\menya\\source\\repos\\MicroService\\ProductsAPI\\Migrations\\20251119082004_DBCreate.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\menya\\source\\repos\\MicroService\\ProductsAPI\\Migrations\\20251119082004_DBCreate.cs",
+              "ToolTip": "C:\\Users\\menya\\source\\repos\\MicroService\\ProductsAPI\\Migrations\\20251119082004_DBCreate.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\menya\\source\\repos\\MicroService\\ProductsAPI\\Migrations\\20251119082004_DBCreate.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T08:20:05.001Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

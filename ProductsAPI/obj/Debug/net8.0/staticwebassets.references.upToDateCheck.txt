@@ -1,0 +1,1 @@
+C:\Users\menya\source\repos\MicroService\OrdersAPI\obj\Debug\net8.0\staticwebassets.build.json
